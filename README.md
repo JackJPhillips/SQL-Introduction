@@ -1,6 +1,6 @@
 # SQL Introduction
 
-This project was completed as part of a Data Technician bootcamp, focusing on developing core SQL skills to extract, analyze, and interpret insights from retail and sales datasets.
+This project was completed as part of a Data Technician bootcamp, focusing on developing core SQL skills to extract, analyse, and interpret insights from retail and sales datasets.
 
 ## Project Overview
 
